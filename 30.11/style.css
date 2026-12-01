@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(210, 207, 195) ;
+}
+
+h1 {
+    color: rgb(185, 107, 7);
+    font-size: 70px;
+    background-color: rgb(237, 216, 183);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+p {
+    color: rgb(42, 28, 5);
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button {
+    color: rgb(213, 148, 42);
+    background-color: rgb(237, 216, 183);
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+   /*distancia da borda*/ padding: 15px;
+   /*arredonda a borda*/ border-radius: 20px;
+   border: none;
+   /*border: 1px solid  rgb(237, 216, 183);*/
+   margin-left: 50px;
+   /*box-shadow: 5px 5px 5px rgb(237, 216, 183);;*/
+   
+
+}
+
+img {
+ /*largura*/   width: 700px;
+ /*altura*/    height: 700px;
+}
+
+.img-coelho {
+    height: 500px;
+}
+
+.img-gato {
+    height: 500px;
+}
+
