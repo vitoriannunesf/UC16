@@ -1,0 +1,41 @@
+.banner {
+    color: rgb(255, 255, 255);
+    height: 920px;
+    background-image: url(./images/fundo5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    gap: 25px;
+    padding: 20px;
+    
+}
+
+.texto {
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    
+}
+
+.link {
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+
+.menudireita {
+    display: flex;
+    gap: 20px;
+}

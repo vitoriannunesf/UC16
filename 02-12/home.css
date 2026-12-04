@@ -1,0 +1,57 @@
+body {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner {
+    height: 1000px;
+    background-image: url(./images/acampamento.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 50px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.login {
+    background-color: rgba(255, 255, 255, 0);
+    color: greenyellow;
+    border-radius: 25px;
+    border: 2px solid greenyellow;
+    padding: 10px 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all ease 0.5s;
+}
+
+.login:hover {
+    background-color: greenyellow;
+    color: black;
+    transform: scale(1.1);
+}
+
+.links:hover {
+    background-color: greenyellow;
+}
+
+a:hover {
+    cursor: pointer;
+    transition: all ease 0.5s;
+    color: yellowgreen;
+    transform: scale(1.1);
+}
