@@ -1,0 +1,110 @@
+.banner {
+    color: white;
+    height: 950px;
+    background-image: url(./images/Ondas\ Abstratas\ em\ Azul\ Profundo.webp);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 20px;
+}
+
+.savinho {
+
+    height: 150px;
+    width: 150px;
+}
+
+.logo {
+    font-size: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.cadastro {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+
+.informacoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.email, .senha {
+    color: white;
+    background-color: rgb(23, 31, 77);
+    width: 300px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 300px;
+    color: white;
+}
+
+.checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.entrar {
+    background-color: brown;
+    border: none;
+    color: white;
+    width: 300px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.botao {
+    padding: 25px;
+}
+
+.esqueci {
+    text-align: center;
+    color: rgb(65, 146, 233);
+}
+
+.continue {
+    text-align: center;
+    color: rgb(173, 181, 181);
+}
+
+.icones {
+     width: 200px;
+}
+
+.tem-conta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: center;
+}
+
+.tem-a {
+    color: rgb(65, 146, 233);
+    text-decoration: none;
+}
