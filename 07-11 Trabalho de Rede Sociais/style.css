@@ -1,0 +1,109 @@
+.banner {
+    color: hwb(34 4% 74%);
+    height: 950px;
+    background-image: url(./images/Papel\ de\ Parede\ Retrô\ em\ Tons\ Terrosos.webp);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    min-height: 100vh;
+}
+
+.logo {
+    max-width: 350px;
+    width: 80%;
+    height: auto;
+}
+
+.painel-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.cadastro {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.informacoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.email, .senha {
+    color: white;
+    background-color: hwb(34 4% 74%);
+    width: 300px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 300px;
+    color: rgb(20, 2, 2);
+}
+
+.checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.entrar {
+    background-color: hwb(35 13% 63%);
+    border: none;
+    color: white;
+    width: 300px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.botao {
+    padding: 10px;
+}
+
+.esqueci {
+    text-align: center;
+    color: rgb(20, 2, 2);
+}
+
+.continue {
+    text-align: center;
+    color: hwb(35 13% 63%);
+}
+
+.icones {
+    width: 200px;
+}
+
+.tem-conta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: center;
+}
+
+.tem-a {
+    color: hwb(35 13% 63%);
+    text-decoration: none;
+}

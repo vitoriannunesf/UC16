@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Needle</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+    <div class="container">
+
+
+
+        <div class="menu">
+
+            <img src="./images/Logo NEEDLE com Disco de Vinil.png" alt="">
+
+
+            <div class="links">
+                <a href="#" class="ativo" aria-current="page">⌂ Home</a>
+                <a href="#">◉ Descobrir</a>
+                <a href="#">▤ Mensagens <span class="notificacao">2</span></a>
+                <a href="#">♫ Biblioteca</a>
+                <a href="#">♡ Curtidas</a>
+            </div>
+
+
+            <div class="playlists">
+                <h3>Playlists</h3>
+
+                <p>♫ Músicas favoritas</p>
+                <p>♫ Descobertas</p>
+                <p>♫ Para relaxar</p>
+                <p>♫ Nostalgia</p>
+            </div>
+
+            <div class="perfil">
+                <img src="https://i.pinimg.com/736x/1b/06/67/1b0667aa909081edb96b6898c672b9b9.jpg" alt="Perfil">
+                <div>
+                    <h4>Seu nome</h4>
+                    <p>@seuusuario</p>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="conteudo">
+
+            <header class="topo">
+
+                <input type="text" placeholder="Pesquisar músicas, artistas e usuários...">
+
+                <button>♡</button>
+
+            </header>
+
+
+            <section class="inicio">
+
+                <h1>Seu universo musical.</h1>
+                <p>Descubra músicas, compartilhe sentimentos e conecte-se através do som.</p>
+
+            </section>
+
+
+
+
+
+           
+
+            <div class="nova-publicacao">
+
+                <img src="https://i.pinimg.com/736x/1b/06/67/1b0667aa909081edb96b6898c672b9b9.jpg" alt="Seu perfil">
+
+                <textarea id="texto-publicacao" placeholder="O que você está ouvindo hoje?"></textarea>
+
+                <button onclick="publicar()">Publicar</button>
+
+            </div>
+
+            
+
+            <div id="minhas-publicacoes">
+
+            </div>
+
+
+
+
+
+            <h2 class="titulo">Para você</h2>
+
+            <div class="publicacao">
+
+                <div class="usuario">
+
+                    <img src="https://i.pinimg.com/736x/ae/32/35/ae32350bccaf286509ffa3bcd989c906.jpg" alt="Usuário">
+
+                    <div>
+                        <h3>Mariana</h3>
+                        <p>@mariana.music · há 2 horas</p>
+                    </div>
+
+                </div>
+
+                <p class="texto">
+                    Essa música tem uma energia que não consigo explicar.
+                    Parece que cada detalhe dela conta uma história. ♡
+                </p>
+
+                <div class="musica">
+
+                    <img src="https://i.scdn.co/image/ab67616d00001e024110bfab1185fdfc9dfc2cf0    "
+                        alt="Capa da música">
+
+                    <div>
+                        <h3>New Romantics</h3>
+                        <p>Taylor Swift</p>
+                    </div>
+
+                    <button>▶</button>
+
+                </div>
+
+                <div class="interacoes">
+                    <button class="curtir" onclick="alternarCurtida(this)">
+                        ♡ <span>124</span>
+                    </button>
+
+                    <span>◯ 28</span>
+                    <span>↗ Compartilhar</span>
+                </div>
+
+            </div>
+
+
+            <div class="publicacao">
+
+                <div class="usuario">
+
+                    <img src="https://i.pinimg.com/1200x/9d/99/68/9d9968232177942be3d710afeb837262.jpg" alt="Usuário">
+
+                    <div>
+                        <h3>Pedro</h3>
+                        <p>@pedro.sounds · há 4 horas</p>
+                    </div>
+
+                </div>
+
+                <p class="texto">
+                    Alguém mais acha que existem músicas que parecem
+                    ter sido feitas para momentos específicos da vida?
+                </p>
+
+                <div class="musica">
+
+                    <img src="https://i.scdn.co/image/ab67616d0000b27326110f06ccf587b0a465f873" alt="Capa da música">
+
+                    <div>
+                        <h3>Por Você</h3>
+                        <p>Jão</p>
+                    </div>
+
+                    <button>▶</button>
+
+                </div>
+
+                <div class="interacoes">
+                    <button class="curtir" onclick="alternarCurtida(this)">
+                        ♡ <span>124</span>
+                    </button>
+
+                    <span>◯ 28</span>
+                    <span>↗ Compartilhar</span>
+                </div>
+            </div>
+
+
+            <div class="publicacao">
+
+                <div class="usuario">
+
+                    <img src="https://i.pinimg.com/736x/6d/30/72/6d30720fcb3a5a540bb9c3791955ca19.jpg" alt="Usuário">
+
+                    <div>
+                        <h3>Ana</h3>
+                        <p>@ana.vibes · há 6 horas</p>
+                    </div>
+
+                </div>
+
+                <p class="texto">
+                    Descobri essa música hoje e já virou uma das minhas favoritas!
+                    Preciso compartilhar com vocês.
+                </p>
+
+                <div class="musica">
+
+                    <img src="https://i.scdn.co/image/ab67616d0000b273e41fa5b33e0b7829d79f3a1a" alt="Capa da música">
+
+                    <div>
+                        <h3>Vida Cara</h3>
+                        <p>Orochi</p>
+                    </div>
+
+                    <button>▶</button>
+
+                </div>
+
+                <div class="interacoes">
+                    <button class="curtir" onclick="alternarCurtida(this)">
+                        ♡ <span>124</span>
+                    </button>
+
+                    <span>◯ 28</span>
+                    <span>↗ Compartilhar</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="lateral">
+
+            <div class="tocando">
+
+                <h3>Em destaque</h3>
+
+                <img src="https://i.scdn.co/image/ab67616d0000b273c820f033bd82bef4355d1563" alt="Capa da música">
+
+                <h2>Deluxe</h2>
+                <p>Shawn Mendes</p>
+
+                <div class="player">
+                    <span>◀</span>
+                    <span>Ⅱ</span>
+                    <span>▶</span>
+                </div>
+
+            </div>
+
+
+            <div class="tendencias">
+
+                <h3>Em alta na comunidade</h3>
+
+                <p>#MusicasDoMomento</p>
+                <p>#MinhaPlaylist</p>
+                <p>#DescobertasMusicais</p>
+                <p>#MeusArtistasFavoritos</p>
+
+            </div>
+
+
+            <div class="amigos">
+
+                <h3>Seus amigos</h3>
+
+                <div>
+                    <img src="https://i.pinimg.com/736x/ae/32/35/ae32350bccaf286509ffa3bcd989c906.jpg" alt="Amigo">
+                    <p>Mariana <span>● Online</span></p>
+                </div>
+
+                <div>
+                    <img src="https://i.pinimg.com/1200x/9d/99/68/9d9968232177942be3d710afeb837262.jpg" alt="Amigo">
+                    <p>Pedro <span>● Online</span></p>
+                </div>
+
+                <div>
+                    <img src="https://i.pinimg.com/736x/6d/30/72/6d30720fcb3a5a540bb9c3791955ca19.jpg" alt="Amigo">
+                    <p>Ana <span>● Online</span></p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function alternarCurtida(botao) {
+            const curtidas = botao.querySelector("span");
+            let quantidade = Number(curtidas.textContent);
+
+            if (botao.classList.contains("curtido")) {
+                botao.classList.remove("curtido");
+                botao.innerHTML = "♡ <span>" + (quantidade - 1) + "</span>";
+            } else {
+                botao.classList.add("curtido");
+                botao.innerHTML = "♥ <span>" + (quantidade + 1) + "</span>";
+            }
+        }
+    </script>
+
+
+<script>
+
+
+function publicar() {
+
+    const campo = document.getElementById("texto-publicacao");
+    const texto = campo.value.trim();
+
+    if (texto === "") {
+        alert("Digite alguma coisa antes de publicar!");
+        return;
+    }
+
+    const publicacao = document.createElement("div");
+    publicacao.className = "minha-publicacao";
+
+    const usuario = document.createElement("div");
+    usuario.className = "usuario";
+
+    const imagem = document.createElement("img");
+    imagem.src = "https://i.pinimg.com/736x/1b/06/67/1b0667aa909081edb96b6898c672b9b9.jpg";
+    imagem.alt = "Seu perfil";
+
+    const informacoes = document.createElement("div");
+
+    const nome = document.createElement("h3");
+    nome.textContent = "Você";
+
+    const horario = document.createElement("p");
+    horario.textContent = "@seuusuario · agora";
+
+    informacoes.append(nome, horario);
+    usuario.append(imagem, informacoes);
+
+    const conteudo = document.createElement("p");
+    conteudo.className = "texto";
+    conteudo.textContent = texto;
+
+   
+    const botoes = document.createElement("div");
+    botoes.className = "botoes-post";
+
+    const editar = document.createElement("button");
+    editar.className = "botao-editar";
+    editar.textContent = "Editar";
+    editar.onclick = function() {
+        editarPublicacao(conteudo);
+    };
+
+    const excluir = document.createElement("button");
+    excluir.className = "botao-excluir";
+    excluir.textContent = "Excluir";
+    excluir.onclick = function() {
+        excluirPublicacao(publicacao);
+    };
+
+    botoes.append(editar, excluir);
+
+    publicacao.append(usuario, conteudo, botoes);
+
+    document.getElementById("minhas-publicacoes")
+        .prepend(publicacao);
+
+    campo.value = "";
+}
+
+
+
+function editarPublicacao(conteudo) {
+
+    const novoTexto = prompt(
+        "Digite o novo texto da publicação:",
+        conteudo.textContent
+    );
+
+    if (novoTexto !== null && novoTexto.trim() !== "") {
+        conteudo.textContent = novoTexto.trim();
+    }
+}
+
+
+
+function excluirPublicacao(publicacao) {
+
+    const confirmar = confirm(
+        "Tem certeza que deseja excluir esta publicação?"
+    );
+
+    if (confirmar) {
+        publicacao.remove();
+    }
+}
+
+</script>
+</body>
+</html>
+
+</body>
+
+</html>
